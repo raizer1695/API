@@ -3,7 +3,7 @@ trabalho de api
 
 Documentação da API de Produtos
 
-Código base
+# Código base
 
 const express = require('express');
 const app = express();
@@ -48,13 +48,13 @@ app.listen(3000, () => console.log('🚀 API na porta 3000'));
 
 app.listen(3000, () => console.log('🚀 API na porta 3000'));
 
-Endpoints
+# Endpoints
 
 escrição: Cria um novo produto
 
 URL: http://localhost:3000/api/produtos
 
-Body (JSON):
+# Body (JSON):
 
 {
   "nome": "Teclado",
@@ -71,7 +71,7 @@ respoosta
   "categoria": "Informática"
 }
 
-Exemplos no Postman
+# Exemplos no Postman
 
 Criar Produto
 
@@ -116,7 +116,7 @@ JSON
 
 
 
-validações implementadas
+# Validações implementadas
 
 1
 {
